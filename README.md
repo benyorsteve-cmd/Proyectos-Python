@@ -8,9 +8,9 @@ El programa elige un número al azar y hay que acertar con el numero correcto
 3. Abrir una terminal (en Windows: PowerShell o el CMD) en la carpeta donde quedo el archivo
 4. Escribir el comando para correrlo:
 
-'''
+´´´
 python 'AdivinaElNumero.py'
-'''
+´´´
 
 ## Reglas del juego
 - El numero tiene un rango del 1 a 25
